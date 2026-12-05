@@ -1,4 +1,8 @@
-# ✒️ Plume — mieux écrire le français
+<p align="center">
+  <img src="public/images/banniere.jpg" alt="Plume, mieux écrire le français : grammaire, orthographe, conjugaison, dictée" width="100%">
+</p>
+
+# Plume — mieux écrire le français
 
 Plume est une application web pour progresser à l'écrit : grammaire, orthographe, conjugaison et dictée.
 Chacun dispose de son espace et avance à son rythme, sur ordinateur, tablette ou téléphone.
@@ -19,6 +23,17 @@ php artisan serve
 - Rappels et purge : lancer `php artisan schedule:run` chaque minute (cron ou planificateur de tâches)
 - Tests : créer une base `plume_test`, puis `php artisan test`
 - En ligne : `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL` publique, et la racine web sur `public/`
+
+## Aperçu
+Les pseudos et les chiffres affichés sont fictifs.
+
+| Mon espace | Mini-cours |
+|---|---|
+| ![Espace personnel : objectif du jour, statistiques et badges](docs/accueil.jpg) | ![Liste des mini-cours par niveau](docs/cours.jpg) |
+
+| Conjugaison | Classement |
+|---|---|
+| ![Exercice de conjugaison avec filtres](docs/conjugaison.jpg) | ![Classement des membres](docs/classement.jpg) |
 
 ## Ce que propose l'application
 
@@ -68,6 +83,7 @@ Les animations sont désactivées si l'appareil demande à les réduire.
 | `resources/views/` | Pages |
 | `public/style.css`, `public/app.js` | Apparence, animations et sons |
 | `tests/Feature/ApplicationTest.php` | Tests automatiques |
+| `design/` | Images originales (logo et bannière) |
 
 ### Points à garder en tête
 - Les réponses enregistrées désignent les questions et les dictées par leur numéro : un numéro n'est jamais réattribué.
