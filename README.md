@@ -4,6 +4,8 @@
 
 # Plume — mieux écrire le français
 
+**Essayer en ligne : [plume.alexbzicker.fr](https://plume.alexbzicker.fr)** — gratuit, avec un compte.
+
 Plume est une application web pour progresser à l'écrit : grammaire, orthographe, conjugaison et dictée.
 Chacun dispose de son espace et avance à son rythme, sur ordinateur, tablette ou téléphone.
 
